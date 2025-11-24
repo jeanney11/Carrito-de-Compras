@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script type="module" src="./js/authUI.js"></script>
+  <script type="module" src="./js/cart.js"></script>
+  <script type="module" src="./js/register.js"></script>
+  <title>Registro</title>
+</head>
+<body>
+  <header>
+    <a href="./index.html" class="logo"><img src="./img/logo3.png" alt="logo" width="120px" /></a>
+    <nav class="navbar">
+      <a href="./index.html" class="title">Home</a>
+      <a href="./historialCompras.html" class="title">Historial de Compras</a>
+      <a href="./carrito.html" class="cart-icon">
+        <img src="./img/carritoC1.png" alt="carrito" />
+        <span class="item-count" id="cart-counter">0</span>
+      </a>
+
+      <a href="./login.html" id="login-link" class="title">Iniciar sesión</a>
+      <a href="./register.html" id="register-link" class="title">Registrarse</a>
+      <span id="user-info" class="title" style="display:none;">
+        Hola, <span id="user-name"></span>
+      </span>
+      <a href="#" id="logout-link" class="title" style="display:none;">Cerrar sesión</a>
+      <a href="./adminUsuarios.html" id="admin-link" class="title" style="display:none;">Admin Usuarios</a>
+    </nav>
+  </header>
+
+  <main class="auth-container">
+    <h1>Registro</h1>
+    <form id="register-form" class="auth-form">
+      <label>
+        Nombre completo
+        <input type="text" id="nombreCompleto" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="email" required />
+      </label>
+
+      <label>
+        Usuario
+        <input type="text" id="username" required />
+      </label>
+
+      <label>
+        Contraseña
+        <input type="password" id="password" required />
+      </label>
+
+      <button type="submit">Crear cuenta</button>
+    </form>
+
+    <p>¿Ya tienes cuenta? <a href="./login.html">Inicia sesión aquí</a></p>
+  </main>
+</body>
+</html>

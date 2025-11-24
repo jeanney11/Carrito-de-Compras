@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <!-- SOLO ESTE SCRIPT -->
+    <script type="module" src="./js/product.js"></script>
+    <script type="module" src="./js/authUI.js"></script>
+    <script type="module" src="./js/cart.js"></script>
+    <title>FootShop</title>
+</head>
+
+<body>
+    <header>
+        <a href="/" class="logo"><img src="./img/logo3.png" alt="logo" width="120px"></a>
+        <nav class="navbar">
+            <a href="./index.html" class="title">Home</a>
+            <a href="./historialCompras.html" class="title">Historial de Compras</a>
+            <a href="./carrito.html" class="cart-icon">
+                <img src="./img/carritoC1.png" alt="carrito" />
+                <span class="item-count" id="cart-counter">0</span>
+            </a>
+
+            <!--<a href="./login.html" id="user-icon" class="user-icon">
+                <img src="./img/usuario.png" alt="usuario" width="32" />
+            </a>-->
+
+            <a href="./login.html" id="login-link" class="title">Iniciar sesión</a>
+            <a href="./register.html" id="register-link" class="title">Registrarse</a>
+            <span id="user-info" class="title" style="display:none;">
+                Hola, <span id="user-name"></span>
+            </span>
+            <a href="#" id="logout-link" class="title" style="display:none;">Cerrar sesión</a>
+            <a href="./adminUsuarios.html" id="admin-link" class="title" style="display:none;">Admin Usuarios</a>
+        </nav>
+
+        <!--  <nav class="navbar">
+            <a href="./historialCompras.html" class="title">Historial de Compras</a>
+            <a href="./carrito.html" class="cart-icon">
+                <img src="./img/carritoC1.png" alt="carrito">
+                <span class="item-count" id="cart-counter">0</span>
+            </a>
+        </nav>-->
+    </header>
+
+    <section id="product-container" class="product"></section>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
